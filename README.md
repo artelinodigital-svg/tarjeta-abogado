@@ -10,3 +10,5 @@ Tarjeta de contacto gratis para abogados y notarios.
 Los datos de cada abogado se guardan solo en su propio teléfono. La página no tiene servidor ni base de datos.
 
 Generador de QR: [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) de Kazuhiko Arase, licencia MIT (incluido en `index.html`).
+
+Dirección: https://artelinodigital-svg.github.io/tarjeta-abogado/
